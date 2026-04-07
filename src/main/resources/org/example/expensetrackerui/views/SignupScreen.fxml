@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Text?>
+<?import io.github.palexdev.materialfx.controls.MFXTextField?>
+<?import io.github.palexdev.materialfx.controls.MFXPasswordField?>
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.expensetrackerui.controller.SignupController"
+      spacing="15" alignment="CENTER" styleClass="signup-vbox">
+    <Text text="Personal Expense Tracker" styleClass="signup-heading"/>
+    <Text text="Create your account" styleClass="signup-subheading"/>
+    <MFXTextField fx:id="fullNameField" promptText="Enter your Full name" />
+    <MFXTextField fx:id="usernameField" promptText="Enter your Username" />
+    <MFXPasswordField fx:id="passwordField" promptText="Enter your password" />
+    <MFXButton fx:id="submitButton" text="Sign Up" onAction="#handleSignup" styleClass="mfx-button"/>
+
+    <Text text="Already have an account? Login" styleClass="link-text" onMouseClicked="#handleLogin" />
+</VBox>
